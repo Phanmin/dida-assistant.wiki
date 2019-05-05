@@ -5,4 +5,4 @@
 ### [需求拆解](https://github.com/Phanmin/dida-assistant/wiki/%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3#3%E9%9C%80%E6%B1%82%E6%8B%86%E8%A7%A3)
 ### [切图](https://github.com/Phanmin/dida-assistant/wiki/%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3#3%E9%9C%80%E6%B1%82%E6%8B%86%E8%A7%A3)
 ## [运营方案]()
-## [技术文档]()
+## [技术文档](https://github.com/Phanmin/dida-assistant/wiki/%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87)
